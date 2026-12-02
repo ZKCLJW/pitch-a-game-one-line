@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const TEXT = `GRAVEYARD SHIFT: night janitor in a haunted mall — mop every store clean before dawn, and whatever follows you, never make eye contact.`;
+const TEXT = `LAST LIGHTHOUSE: you are the keeper in 1897 — keep the lamp lit through the storm, and ignore the ships that signal back in your own name.`;
 
 // Validate before writing: the gate requires UTF-8 text of 1..140
 // characters, not only whitespace.
